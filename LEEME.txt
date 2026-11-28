@@ -133,6 +133,40 @@ FOTOS NUEVAS DE LA TIENDA (versión 11)
 - Si ya habías configurado la tienda: Zonas > "🏬 Completar con la plantilla de la
   tienda". Agrega las zonas nuevas y actualiza las descripciones sin tocar lo contado.
 
+MARCAR ZONAS SOBRE LA FOTO (versión 13)
+- En el mapa de un mueble: "＋ Marcar otra zona en esta foto". Arrastra el dedo
+  sobre la foto para dibujar el recuadro (gabinete, cajón de abajo…), pon código y
+  descripción y guarda. Puedes marcar varias seguidas.
+- Menú ⋯ de una zona: "✏ Ajustar su recuadro en la foto" para corregir dónde está,
+  o "🗺 Marcarla sobre una foto de la tienda" si no tenía.
+
+MOVER PRODUCTOS DE ZONA (versión 12)
+- Productos > "📦 Mover productos a otra zona": Desde (Todas / Sin zona / una zona),
+  Categoría (opcional) y Hacia la zona (ej. MA-1). Muestra cuántos productos y
+  unidades se mueven antes de confirmar.
+
+SINCRONIZAR VARIOS CELULARES (versión 12)
+Todos los celulares conectados comparten productos, fotos, zonas, categorías,
+conteos y diferencias. Funciona con una hoja de Google Sheets en tu Drive.
+1. En Google Drive crea una hoja de cálculo: "Bella Donna Inventario".
+2. Menú Extensiones > Apps Script. Borra todo y pega el archivo Code.gs completo.
+3. En la línea  const CLAVE = 'CAMBIA-ESTA-CLAVE';  pon una clave tuya. Guarda.
+4. Implementar > Nueva implementación > ⚙ Aplicación web.
+   Ejecutar como: Yo · Quién tiene acceso: Cualquier persona > Implementar.
+   Autoriza los permisos (Configuración avanzada > Ir a… > Permitir).
+5. Copia la URL que termina en /exec.
+6. En CADA celular: Excel > "☁ Sincronizar entre celulares" > pega la URL y la
+   clave > Conectar. El primer celular sube todo lo que ya tiene; los demás lo bajan.
+- Se sincroniza solo: al abrir la app, cada 45 segundos y unos segundos después
+  de cada cambio. Sin internet sigue funcionando y sube lo pendiente al reconectar.
+  Arriba se ve "☁ Sincronizado hh:mm · N pendiente(s)".
+- Si dos personas cuentan el mismo producto en zonas distintas, se conservan las
+  dos cantidades. En la misma zona, queda el conteo más reciente.
+- En la hoja verás la pestaña "Productos" (inventario legible) y "Datos" (no la
+  edites). Las fotos quedan en la carpeta de Drive "Bella Donna fotos".
+- Si cambias Code.gs: Implementar > Gestionar implementaciones > ✏ > Versión
+  nueva, para mantener la misma URL.
+
 ACTUALIZAR LA APP
 - Reemplaza index.html en GitHub. Los datos guardados en los celulares no se borran.
 - No borres los datos de Chrome del celular sin antes guardar un respaldo.
