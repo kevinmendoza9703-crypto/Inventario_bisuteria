@@ -75,6 +75,29 @@ BÚSQUEDA MEJORADA Y EDITAR ZONAS (versión 5)
 - Editar zonas: abre un producto > "Cantidades por zona". Cambia la zona de una fila
   para moverlo, ✕ para quitarlo de esa zona, "+ Agregar otra zona" para repartirlo.
 
+MÉTODO DE INVENTARIO DE LA TIENDA (versión 6)
+- 👤 En la parte de arriba, toca "¿Quién cuenta?" y escribe tu nombre (queda en
+  las zonas contadas, verificadas y en las diferencias).
+- Zonas y categ. > "Configurar tienda Bella Donna": crea las 45 zonas del método
+  (VV vitrina vertical, RR repisas rosadas, MM mueble de madera, RB/CB repisas y
+  cómoda de collares con cajones, RD/CD repisas y cómoda Rosegold, ET tomatodos,
+  MA mostrador de accesorios, MR mostrador de relojes) agrupadas por mueble, y las
+  categorías Arreglo, Tomatodo, Reloj, Peluche, Juguete y Joyero.
+- Estados de zona: pendiente → en conteo → contada → (recuento) → verificada.
+  En Contar, al terminar la zona: "✓ Zona contada".
+- Caja "por resolver": en "Inventariar con foto", si no sabes qué es la pieza,
+  "📦 a la caja por resolver". El supervisor la completa desde Zonas (no va a la
+  carga masiva hasta resolverla).
+- Control: "🎲 Elegir muestra" escoge 1 de cada 5 zonas contadas. En el menú ⋯ de la
+  zona: "Verificar (recuento a ciegas)": no muestra lo registrado; si la diferencia
+  pasa de 2 unidades o 5 %, la zona queda en recuento (amarilla).
+- Etiquetas por zona (menú ⋯): una por unidad contada en esa zona. Nuevo formato
+  "tipo pesa 54 × 11 mm" para impresora térmica.
+- Escanear un código (▦) en Contar suma +1 en la zona elegida.
+- Conteo cíclico: prioridad A (cada 7 días), B (30), C (90) por categoría (las de
+  plata suben a A). "Contar ahora" hace el conteo a ciegas y guarda cada diferencia
+  con su causa. El Excel trae las hojas "Zonas" y "Diferencias".
+
 ACTUALIZAR LA APP
 - Reemplaza index.html en GitHub. Los datos guardados en los celulares no se borran.
 - No borres los datos de Chrome del celular sin antes guardar un respaldo.
