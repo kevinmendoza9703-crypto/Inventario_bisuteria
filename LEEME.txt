@@ -125,6 +125,14 @@ IMPRIMIR CÓDIGOS DE ZONA (versión 9)
 - Para imprimir desde el celular: en la ventana de impresión elige tu impresora
   (o "Guardar como PDF" y lo imprimes en otra PC). Escala 100 %, papel A4.
 
+FOTOS NUEVAS DE LA TIENDA (versión 11)
+- Las 7 fotos de referencia se cambiaron por las fotos frontales nuevas.
+- Zonas nuevas: MM-G1 y MM-G2 (gabinetes del mueble de madera), ET-T (cajas de
+  regalo encima del estante de tomatodos) y MR-C (cajón del mostrador de relojes).
+  Total: 49 zonas.
+- Si ya habías configurado la tienda: Zonas > "🏬 Completar con la plantilla de la
+  tienda". Agrega las zonas nuevas y actualiza las descripciones sin tocar lo contado.
+
 ACTUALIZAR LA APP
 - Reemplaza index.html en GitHub. Los datos guardados en los celulares no se borran.
 - No borres los datos de Chrome del celular sin antes guardar un respaldo.
