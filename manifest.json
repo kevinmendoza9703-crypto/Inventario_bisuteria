@@ -1,7 +1,7 @@
 {
-  "name": "Inventario Bisutería",
-  "short_name": "Inventario",
-  "description": "Inventario de bisutería con fotos por SKU y carga masiva al punto de venta",
+  "name": "Bella Donna",
+  "short_name": "Bella Donna",
+  "description": "Bella Donna: inventario de joyas y accesorios con fotos por SKU y carga masiva al punto de venta",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

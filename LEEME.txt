@@ -98,6 +98,33 @@ MÉTODO DE INVENTARIO DE LA TIENDA (versión 6)
   plata suben a A). "Contar ahora" hace el conteo a ciegas y guarda cada diferencia
   con su causa. El Excel trae las hojas "Zonas" y "Diferencias".
 
+FOTOS DE LA TIENDA COMO MAPA (versión 7)
+- En Contar, sin zona elegida, aparece "🗺 Mapa de la tienda" con las fotos de los
+  7 muebles. Toca el mueble y luego el recuadro de la zona: queda elegida.
+  Colores: verde = contada, amarillo = recontar, azul = en conteo.
+- Con la zona elegida, se ve la foto del mueble con la zona resaltada.
+- En Zonas: "🗺 Ver en foto" por mueble, y en el menú ⋯ de cada zona su foto.
+- Zonas nuevas o muebles que no salen en las fotos: menú ⋯ > "📷 Tomar foto de
+  referencia de la zona".
+
+NUEVAS ZONAS CON FOTO (versión 8)
+- "＋ Zona" (en Contar), "＋ Nueva zona (con foto)" y "＋" junto a cada mueble (en
+  Zonas), o la tarjeta "Nueva zona con foto" del mapa.
+- La zona no se guarda sin su foto. El código se sugiere solo (VE-1, VE-2…) y al
+  guardar puedes seguir agregando zonas al mismo mueble.
+- Los muebles nuevos aparecen en el Mapa de la tienda con la foto de sus zonas.
+- Zonas sin foto se marcan "📷 sin foto": tócalo para tomarla.
+
+IMPRIMIR CÓDIGOS DE ZONA (versión 9)
+- Zonas > "🖨 Imprimir códigos de zonas": marca zonas sueltas, "Todo el mueble" o
+  "Todas". Se juntan en hojas A4 con líneas punteadas para recortar.
+- Tamaños: Grande (8 por hoja, para muebles), Mediano (18, repisas), Pequeño (36,
+  bandejas y cajones). Opciones: QR, descripción y foto (en zonas nuevas).
+- Cada sticker trae un QR: en Contar, ▦ escanear el QR elige esa zona al instante.
+- Una sola zona: menú ⋯ de la zona > "Imprimir el código de esta zona".
+- Para imprimir desde el celular: en la ventana de impresión elige tu impresora
+  (o "Guardar como PDF" y lo imprimes en otra PC). Escala 100 %, papel A4.
+
 ACTUALIZAR LA APP
 - Reemplaza index.html en GitHub. Los datos guardados en los celulares no se borran.
 - No borres los datos de Chrome del celular sin antes guardar un respaldo.
